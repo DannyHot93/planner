@@ -1,5 +1,27 @@
 [
   {
+    "id": "ps_1796073543349_471408f9",
+    "type": "production-schedule",
+    "uploadedAt": "2026-11-30T21:19:03.349Z",
+    "memo": "",
+    "summary": "2026년 12월 14일 충북 시사토론 창 프로그램의 2026년 연간뉴스분석 녹화 의뢰 내용입니다.",
+    "details": {
+      "period": "2026-12-14 ~ 2026-12-14",
+      "title": "충북 시사토론 창",
+      "entries": [
+        {
+          "date": "2026-12-14",
+          "time": "12:30-13:40",
+          "place": "4층 뉴스룸 (스튜디오)",
+          "person": "설경철 (담당PD), 패널 4명",
+          "note": "녹화내용: 2026년 연간뉴스분석, 패널 4명 출연 / 좌 2명, 우 2명",
+          "sourceLabel": "녹화일시"
+        }
+      ],
+      "scheduleType": "production"
+    }
+  },
+  {
     "id": "ps_1796073515492_eab0e315",
     "type": "production-schedule",
     "uploadedAt": "2026-11-30T21:18:35.492Z",
