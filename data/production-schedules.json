@@ -1,5 +1,27 @@
 [
   {
+    "id": "ps_1796073515492_eab0e315",
+    "type": "production-schedule",
+    "uploadedAt": "2026-11-30T21:18:35.492Z",
+    "memo": "",
+    "summary": "2026년 12월 29일 화요일 오전 10시부터 진행되는 '충북 시사토론 창' 신년 특집 녹화 일정입니다.",
+    "details": {
+      "period": "2026-12-29 ~ 2026-12-29",
+      "title": "충북 시사토론 창",
+      "entries": [
+        {
+          "date": "2026-12-29",
+          "time": "10:00-11:10",
+          "place": "4층 뉴스룸",
+          "person": "설경철(담당PD)",
+          "note": "녹화내용: 2027 신년특집대담-도지사, 특기사항: 출연 1명 출연 / 대담",
+          "sourceLabel": "녹화일시"
+        }
+      ],
+      "scheduleType": "production"
+    }
+  },
+  {
     "id": "ps_1796073485327_e9ea91db",
     "type": "production-schedule",
     "uploadedAt": "2026-11-30T21:18:05.327Z",
