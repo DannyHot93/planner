@@ -91,7 +91,7 @@
     "id": "ps_1795590039887_fdb983f2",
     "type": "production-schedule",
     "uploadedAt": "2026-11-25T07:00:39.888Z",
-    "memo": "",
+    "memo": "생방송",
     "summary": "2026년 12월 8일 4층 스튜디오에서 진행되는 '프라임인터뷰' 프로그램의 녹화 의뢰서입니다.",
     "details": {
       "period": "2026-12-08",
@@ -106,7 +106,8 @@
           "sourceLabel": "녹화일시"
         }
       ],
-      "scheduleType": "production"
+      "scheduleType": "production",
+      "program": "프라임인터뷰"
     }
   },
   {
