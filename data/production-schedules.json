@@ -1,5 +1,27 @@
 [
   {
+    "id": "ps_1796347159151_962d2ba4",
+    "type": "production-schedule",
+    "uploadedAt": "2026-12-04T01:19:19.151Z",
+    "memo": "",
+    "summary": "2020년 12월 8일 충북 시사토론 창 프로그램 녹화 의뢰 일정",
+    "details": {
+      "period": "2020-12-08 ~ 2020-12-08",
+      "title": "충북 시사토론 창",
+      "entries": [
+        {
+          "date": "2026-12-08",
+          "time": "16:00-16:30",
+          "place": "4층 뉴스룸",
+          "person": "설경철(담당PD), 이연희 의원, 패널 1명",
+          "note": "녹화내용: 이연희 의원-예결위 결과, 특기사항: 패널 1명 출연",
+          "sourceLabel": "녹화일시"
+        }
+      ],
+      "scheduleType": "production"
+    }
+  },
+  {
     "id": "ps_1796073543349_471408f9",
     "type": "production-schedule",
     "uploadedAt": "2026-11-30T21:19:03.349Z",
