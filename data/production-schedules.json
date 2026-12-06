@@ -133,50 +133,6 @@
     }
   },
   {
-    "id": "ps_1795422942449_323edb5c",
-    "type": "production-schedule",
-    "uploadedAt": "2026-11-23T08:35:42.450Z",
-    "memo": "",
-    "summary": "2026년 12월 19일 방송 예정인 '프라임인터뷰' 프로그램의 11월 30일 녹화 의뢰 일정입니다.",
-    "details": {
-      "period": "2026-11-30 ~ 2026-11-30",
-      "title": "프라임인터뷰",
-      "entries": [
-        {
-          "date": "2026-11-30",
-          "time": "14:00 - 15:00",
-          "place": "4층 스튜디오",
-          "person": "문예진 대표(출연), 민수빈(담당PD)",
-          "note": "방송: 2026-12-19",
-          "sourceLabel": "녹화일시"
-        }
-      ],
-      "scheduleType": "production"
-    }
-  },
-  {
-    "id": "ps_1795412407170_cf66b1cd",
-    "type": "production-schedule",
-    "uploadedAt": "2026-11-23T05:40:07.171Z",
-    "memo": "",
-    "summary": "‘충북 시사토론 창’ 프로그램의 ‘2차 공공기관 이전’ 관련 녹화 의뢰 일정입니다.",
-    "details": {
-      "period": null,
-      "title": "충북 시사토론 창",
-      "entries": [
-        {
-          "date": "2026-12-04",
-          "time": "10:30-11:40",
-          "place": "4층 뉴스룸 (스튜디오)",
-          "person": "담당PD: 설경철, 패널 3명",
-          "note": "녹화내용: 2차 공공기관 이전 / 특기사항: 패널 좌 1명, 우 2명",
-          "sourceLabel": "녹화일시"
-        }
-      ],
-      "scheduleType": "production"
-    }
-  },
-  {
     "id": "ps_1795405666624_2215360f",
     "type": "production-schedule",
     "uploadedAt": "2026-11-23T03:47:46.625Z",
@@ -192,50 +148,6 @@
           "place": "4층 스튜디오",
           "person": "이혜연 지휘자, 민수빈(PD)",
           "note": "방송: 2026-12-26",
-          "sourceLabel": "녹화일시"
-        }
-      ],
-      "scheduleType": "production"
-    }
-  },
-  {
-    "id": "ps_1795168960483_8fe7b6ae",
-    "type": "production-schedule",
-    "uploadedAt": "2026-11-20T10:02:40.484Z",
-    "memo": "",
-    "summary": "전국시대 프로그램의 2020년 12월 2일 공개홀 스튜디오 녹화 일정입니다.",
-    "details": {
-      "period": null,
-      "title": "전국시대",
-      "entries": [
-        {
-          "date": "2026-12-02",
-          "time": "10:30-11:30",
-          "place": "공개홀",
-          "person": "장세일",
-          "note": "스튜디오 녹화",
-          "sourceLabel": "녹화일시"
-        }
-      ],
-      "scheduleType": "production"
-    }
-  },
-  {
-    "id": "ps_1794209934763_d3a4c8b7",
-    "type": "production-schedule",
-    "uploadedAt": "2026-11-09T07:38:54.764Z",
-    "memo": "",
-    "summary": "옴부즈맨 프로그램 <볼수록 더 좋은 TV>의 뉴스 스튜디오 녹화의뢰서 일정입니다.",
-    "details": {
-      "period": "2020-12-01 ~ 2020-12-01",
-      "title": "옴부즈맨 프로그램 <볼수록 더 좋은 TV>",
-      "entries": [
-        {
-          "date": "2026-12-01",
-          "time": "14:20-16:00",
-          "place": "뉴스 스튜디오",
-          "person": "장세일(PD), 이황주, 박서영, 신동일, 이혜정, 김현희, 강창묵, 김영수",
-          "note": "하반기 녹화방송. 리허설 14:00~14:20. MC + 패널 2명 고정, 출연자 1명씩 IN & OUT, 스튜디오 총 5명 출연.",
           "sourceLabel": "녹화일시"
         }
       ],
@@ -289,23 +201,6 @@
       "entries": [
         {
           "date": "2026-12-13"
-        }
-      ]
-    }
-  },
-  {
-    "id": "ps_1794174876890_1149ac24",
-    "type": "production-schedule",
-    "uploadedAt": "2026-11-08T21:54:36.891Z",
-    "memo": "이상훈/안대현 · 2026-12-06",
-    "summary": "이상훈/안대현 · 2026-12-06",
-    "details": {
-      "title": "이상훈/안대현",
-      "program": "이상훈/안대현",
-      "scheduleType": "production",
-      "entries": [
-        {
-          "date": "2026-12-06"
         }
       ]
     }
