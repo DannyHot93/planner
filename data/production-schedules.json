@@ -1,5 +1,23 @@
 [
   {
+    "id": "ps_1796619516211_b072a824",
+    "type": "production-schedule",
+    "uploadedAt": "2026-12-07T04:58:36.212Z",
+    "memo": "더빙 · 2026-12-07",
+    "summary": "더빙 · 2026-12-07 14:20, 15:00",
+    "details": {
+      "title": "더빙",
+      "program": "더빙",
+      "scheduleType": "production",
+      "entries": [
+        {
+          "date": "2026-12-07",
+          "time": "14:20, 15:00"
+        }
+      ]
+    }
+  },
+  {
     "id": "ps_1796347159151_962d2ba4",
     "type": "production-schedule",
     "uploadedAt": "2026-12-04T01:19:19.151Z",
