@@ -1,5 +1,23 @@
 [
   {
+    "id": "ps_1796707584507_1a4c1a57",
+    "type": "production-schedule",
+    "uploadedAt": "2026-12-08T05:26:24.508Z",
+    "memo": "기술국 AI성과발표회 · 2026-12-17",
+    "summary": "기술국 AI성과발표회 · 2026-12-17 14:00~17:00",
+    "details": {
+      "title": "기술국 AI성과발표회",
+      "program": "기술국 AI성과발표회",
+      "scheduleType": "production",
+      "entries": [
+        {
+          "date": "2026-12-17",
+          "time": "14:00~17:00"
+        }
+      ]
+    }
+  },
+  {
     "id": "ps_1796695646087_1879c630",
     "type": "production-schedule",
     "uploadedAt": "2026-12-08T02:07:26.118Z",
