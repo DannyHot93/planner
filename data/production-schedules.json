@@ -1,5 +1,27 @@
 [
   {
+    "id": "ps_1796695646087_1879c630",
+    "type": "production-schedule",
+    "uploadedAt": "2026-12-08T02:07:26.118Z",
+    "memo": "",
+    "summary": "충북 시사토론 창 · 2026-12-14 12:30",
+    "details": {
+      "title": "충북 시사토론 창",
+      "program": "충북 시사토론 창",
+      "entries": [
+        {
+          "date": "2026-12-14",
+          "time": "12:30",
+          "place": "4층 뉴스룸",
+          "person": "담당PD 설경철",
+          "note": "스튜디오"
+        }
+      ],
+      "external_id": "0c25bf63-32b8-41f0-a0a9-55b42f5bc675"
+    },
+    "external_id": "0c25bf63-32b8-41f0-a0a9-55b42f5bc675"
+  },
+  {
     "id": "ps_1796695593816_493ddb4d",
     "type": "production-schedule",
     "uploadedAt": "2026-12-08T02:06:33.817Z",
