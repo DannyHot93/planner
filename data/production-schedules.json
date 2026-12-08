@@ -1,5 +1,23 @@
 [
   {
+    "id": "ps_1796707828809_78276ee8",
+    "type": "production-schedule",
+    "uploadedAt": "2026-12-08T05:30:28.810Z",
+    "memo": "로컬브랜딩딩대학 · 2026-12-21",
+    "summary": "로컬브랜딩딩대학 · 2026-12-21 10:30~16:00",
+    "details": {
+      "title": "로컬브랜딩딩대학",
+      "program": "로컬브랜딩딩대학",
+      "scheduleType": "production",
+      "entries": [
+        {
+          "date": "2026-12-21",
+          "time": "10:30~16:00"
+        }
+      ]
+    }
+  },
+  {
     "id": "ps_1796707584507_1a4c1a57",
     "type": "production-schedule",
     "uploadedAt": "2026-12-08T05:26:24.508Z",
