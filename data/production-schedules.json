@@ -1,5 +1,27 @@
 [
   {
+    "id": "ps_1796843499999_c6107131",
+    "type": "production-schedule",
+    "uploadedAt": "2026-12-09T19:11:40.000Z",
+    "memo": "",
+    "summary": "2025년 12월 15일 프라임인터뷰 녹화 의뢰서 일정",
+    "details": {
+      "period": null,
+      "title": "프라임인터뷰",
+      "entries": [
+        {
+          "date": "2026-12-15",
+          "time": "14:00-15:00",
+          "place": "4층 스튜디오",
+          "person": "민수빈(PD), 김승수, 정민기",
+          "note": "방송: 2026-01-02, 괴산군 기획홍보과 홍보팀, 출연자 2명",
+          "sourceLabel": "녹화일시"
+        }
+      ],
+      "scheduleType": "production"
+    }
+  },
+  {
     "id": "ps_1796780998370_c1b5353b",
     "type": "production-schedule",
     "uploadedAt": "2026-12-09T01:49:58.370Z",
