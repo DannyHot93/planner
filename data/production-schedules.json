@@ -1,5 +1,23 @@
 [
   {
+    "id": "ps_1796853564739_c4697bc1",
+    "type": "production-schedule",
+    "uploadedAt": "2026-12-09T21:59:24.740Z",
+    "memo": "전락국 임유화 · 2026-12-16",
+    "summary": "전락국 임유화 · 2026-12-16 12:30",
+    "details": {
+      "title": "전락국 임유화",
+      "program": "전락국 임유화",
+      "scheduleType": "production",
+      "entries": [
+        {
+          "date": "2026-12-16",
+          "time": "12:30"
+        }
+      ]
+    }
+  },
+  {
     "id": "ps_1796843499999_c6107131",
     "type": "production-schedule",
     "uploadedAt": "2026-12-09T19:11:40.000Z",
