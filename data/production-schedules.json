@@ -1,5 +1,27 @@
 [
   {
+    "id": "ps_1796780978441_e006f360",
+    "type": "production-schedule",
+    "uploadedAt": "2026-12-09T01:49:38.441Z",
+    "memo": "",
+    "summary": "12월 15일 화요일 공개홀에서 진행되는 프로그램 '전국시대'의 스튜디오 녹화 의뢰서입니다.",
+    "details": {
+      "period": "2020-12-15 ~ 2020-12-15",
+      "title": "전국시대",
+      "entries": [
+        {
+          "date": "2026-12-15",
+          "time": "10:30-11:30",
+          "place": "공개홀",
+          "person": "장세일",
+          "note": "녹화내용: 전국시대 스튜디오 녹화",
+          "sourceLabel": "녹화일시"
+        }
+      ],
+      "scheduleType": "production"
+    }
+  },
+  {
     "id": "ps_1796707828809_78276ee8",
     "type": "production-schedule",
     "uploadedAt": "2026-12-08T05:30:28.810Z",
