@@ -22,28 +22,6 @@
     }
   },
   {
-    "id": "ps_1796780998370_c1b5353b",
-    "type": "production-schedule",
-    "uploadedAt": "2026-12-09T01:49:58.370Z",
-    "memo": "",
-    "summary": "전국시대 · 2026-12-15 10:30",
-    "details": {
-      "title": "전국시대",
-      "program": "전국시대",
-      "entries": [
-        {
-          "date": "2026-12-15",
-          "time": "10:30",
-          "place": "공개홀",
-          "person": "담당PD 장세일",
-          "note": "스튜디오"
-        }
-      ],
-      "external_id": "06115e41-5cfa-4418-b0e5-6b4fc612853f"
-    },
-    "external_id": "06115e41-5cfa-4418-b0e5-6b4fc612853f"
-  },
-  {
     "id": "ps_1796780978441_e006f360",
     "type": "production-schedule",
     "uploadedAt": "2026-12-09T01:49:38.441Z",
