@@ -1,5 +1,27 @@
 [
   {
+    "id": "ps_1796948033965_da0efebc",
+    "type": "production-schedule",
+    "uploadedAt": "2026-12-11T00:13:53.966Z",
+    "memo": "",
+    "summary": "프라임인터뷰 · 2026-12-15 14:00",
+    "details": {
+      "title": "프라임인터뷰",
+      "program": "프라임인터뷰",
+      "entries": [
+        {
+          "date": "2026-12-15",
+          "time": "14:00",
+          "place": "4층 스튜디오",
+          "person": "담당PD 민수빈",
+          "note": "스튜디오 / 방송: 2026-01-02 00:00"
+        }
+      ],
+      "external_id": "5725e298-a8c1-4bd0-9dec-6b6ab7702b20"
+    },
+    "external_id": "5725e298-a8c1-4bd0-9dec-6b6ab7702b20"
+  },
+  {
     "id": "ps_1796853564739_c4697bc1",
     "type": "production-schedule",
     "uploadedAt": "2026-12-09T21:59:24.740Z",
