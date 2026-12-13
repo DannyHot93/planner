@@ -142,46 +142,6 @@
     "external_id": "5f4a4292-be6d-4e8f-b7ac-b06a6566c86e"
   },
   {
-    "id": "ps_1796695445232_f8813176",
-    "type": "production-schedule",
-    "uploadedAt": "2026-12-08T02:04:05.233Z",
-    "memo": "",
-    "summary": "충북 시사토론 창 · 2026-12-08 16:00",
-    "details": {
-      "title": "충북 시사토론 창",
-      "program": "충북 시사토론 창",
-      "entries": [
-        {
-          "date": "2026-12-08",
-          "time": "16:00",
-          "place": "4층 뉴스룸",
-          "person": "담당PD 설경철",
-          "note": "스튜디오"
-        }
-      ],
-      "external_id": "57498308-395d-4ec6-a840-bb6974822ba0"
-    },
-    "external_id": "57498308-395d-4ec6-a840-bb6974822ba0"
-  },
-  {
-    "id": "ps_1796619516211_b072a824",
-    "type": "production-schedule",
-    "uploadedAt": "2026-12-07T04:58:36.212Z",
-    "memo": "더빙 · 2026-12-07",
-    "summary": "더빙 · 2026-12-07 14:20, 15:00",
-    "details": {
-      "title": "더빙",
-      "program": "더빙",
-      "scheduleType": "production",
-      "entries": [
-        {
-          "date": "2026-12-07",
-          "time": "14:20, 15:00"
-        }
-      ]
-    }
-  },
-  {
     "id": "ps_1796073543349_471408f9",
     "type": "production-schedule",
     "uploadedAt": "2026-11-30T21:19:03.349Z",
@@ -248,73 +208,6 @@
     }
   },
   {
-    "id": "ps_1796073455029_ad146f78",
-    "type": "production-schedule",
-    "uploadedAt": "2026-11-30T21:17:35.029Z",
-    "memo": "",
-    "summary": "프로그램 '충북 시사토론 창'의 '에너지 빈곤층' 관련 녹화 의뢰 일정입니다.",
-    "details": {
-      "period": "2020-12-09 ~ 2020-12-09",
-      "title": "충북 시사토론 창",
-      "entries": [
-        {
-          "date": "2026-12-09",
-          "time": "15:10-16:20",
-          "place": "4층 뉴스룸 (스튜디오)",
-          "person": "설경철 PD, 패널 3명",
-          "note": "녹화내용: 에너지 빈곤층 / 특기사항: 패널 3명 출연(좌 1명, 우 2명) / 방송일시 미기재",
-          "sourceLabel": "녹화일시"
-        }
-      ],
-      "scheduleType": "production"
-    }
-  },
-  {
-    "id": "ps_1795590039887_fdb983f2",
-    "type": "production-schedule",
-    "uploadedAt": "2026-11-25T07:00:39.888Z",
-    "memo": "생방송",
-    "summary": "2026년 12월 8일 4층 스튜디오에서 진행되는 '프라임인터뷰' 프로그램의 녹화 의뢰서입니다.",
-    "details": {
-      "period": "2026-12-08",
-      "title": "프라임인터뷰",
-      "entries": [
-        {
-          "date": "2026-12-08",
-          "time": "14:00-15:00",
-          "place": "4층 스튜디오",
-          "person": "민수빈(담당PD), 김혜숙(스마트경영포럼 대외전략총괄본부장)",
-          "note": "방송: 2026-12-19. 특기사항: *11월 26일(목) 예정되어있던 녹화 연기",
-          "sourceLabel": "녹화일시"
-        }
-      ],
-      "scheduleType": "production",
-      "program": "프라임인터뷰"
-    }
-  },
-  {
-    "id": "ps_1795405666624_2215360f",
-    "type": "production-schedule",
-    "uploadedAt": "2026-11-23T03:47:46.625Z",
-    "memo": "",
-    "summary": "2026년 12월 9일에 진행되는 프라임인터뷰 프로그램의 녹화 의뢰서입니다.",
-    "details": {
-      "period": null,
-      "title": "프라임인터뷰",
-      "entries": [
-        {
-          "date": "2026-12-09",
-          "time": "14:00-15:00",
-          "place": "4층 스튜디오",
-          "person": "이혜연 지휘자, 민수빈(PD)",
-          "note": "방송: 2026-12-26",
-          "sourceLabel": "녹화일시"
-        }
-      ],
-      "scheduleType": "production"
-    }
-  },
-  {
     "id": "ps_1794174993018_7fb91671",
     "type": "production-schedule",
     "uploadedAt": "2026-11-08T21:56:33.044Z",
@@ -346,23 +239,6 @@
         {
           "date": "2026-12-20",
           "time": ""
-        }
-      ]
-    }
-  },
-  {
-    "id": "ps_1794174917852_edac602a",
-    "type": "production-schedule",
-    "uploadedAt": "2026-11-08T21:55:17.880Z",
-    "memo": "박현서/사무실 · 2026-12-13",
-    "summary": "박현서/사무실 · 2026-12-13",
-    "details": {
-      "title": "박현서/사무실",
-      "program": "박현서/사무실",
-      "scheduleType": "production",
-      "entries": [
-        {
-          "date": "2026-12-13"
         }
       ]
     }
