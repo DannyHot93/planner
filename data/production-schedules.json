@@ -1,5 +1,27 @@
 [
   {
+    "id": "ps_1797398412815_dd6ca5e1",
+    "type": "production-schedule",
+    "uploadedAt": "2026-12-16T05:20:12.815Z",
+    "memo": "",
+    "summary": "12월 23일 수요일, 정오의 희망곡 '심쿵라이브' 가수 최윤영의 녹화 의뢰 일정입니다.",
+    "details": {
+      "period": "2020-12-23 ~ 2020-12-23",
+      "title": "정오의 희망곡",
+      "entries": [
+        {
+          "date": "2026-12-23",
+          "time": "13:00-14:00",
+          "place": "FM DJ 부스 - B",
+          "person": "담당PD: 박서영, 출연: 가수 최윤영",
+          "note": "방송: 2020-12-23 13:00 (60분 간), *심쿵라이브 가수 최윤영, 아티스트 일렉기타 직접 연주 및 라이브, 아티스트 측에서 일렉기타 및 페달보드를 직접 지참할 예정, 문의: 황영은 작가님",
+          "sourceLabel": "녹화일시"
+        }
+      ],
+      "scheduleType": "production"
+    }
+  },
+  {
     "id": "ps_1796948033965_da0efebc",
     "type": "production-schedule",
     "uploadedAt": "2026-12-11T00:13:53.966Z",
