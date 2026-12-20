@@ -22,68 +22,6 @@
     }
   },
   {
-    "id": "ps_1796948033965_da0efebc",
-    "type": "production-schedule",
-    "uploadedAt": "2026-12-11T00:13:53.966Z",
-    "memo": "",
-    "summary": "프라임인터뷰 · 2026-12-15 14:00",
-    "details": {
-      "title": "프라임인터뷰",
-      "program": "프라임인터뷰",
-      "entries": [
-        {
-          "date": "2026-12-15",
-          "time": "14:00",
-          "place": "4층 스튜디오",
-          "person": "담당PD 민수빈",
-          "note": "스튜디오 / 방송: 2026-01-02 00:00"
-        }
-      ],
-      "external_id": "5725e298-a8c1-4bd0-9dec-6b6ab7702b20"
-    },
-    "external_id": "5725e298-a8c1-4bd0-9dec-6b6ab7702b20"
-  },
-  {
-    "id": "ps_1796853564739_c4697bc1",
-    "type": "production-schedule",
-    "uploadedAt": "2026-12-09T21:59:24.740Z",
-    "memo": "전락국 임유화 · 2026-12-16",
-    "summary": "전락국 임유화 · 2026-12-16 12:30",
-    "details": {
-      "title": "전략국 임유화",
-      "program": "전략국 임유화",
-      "scheduleType": "production",
-      "entries": [
-        {
-          "date": "2026-12-16",
-          "time": "12:30"
-        }
-      ]
-    }
-  },
-  {
-    "id": "ps_1796780978441_e006f360",
-    "type": "production-schedule",
-    "uploadedAt": "2026-12-09T01:49:38.441Z",
-    "memo": "",
-    "summary": "12월 15일 화요일 공개홀에서 진행되는 프로그램 '전국시대'의 스튜디오 녹화 의뢰서입니다.",
-    "details": {
-      "period": "2020-12-15 ~ 2020-12-15",
-      "title": "전국시대",
-      "entries": [
-        {
-          "date": "2026-12-15",
-          "time": "10:30-11:30",
-          "place": "공개홀",
-          "person": "장세일",
-          "note": "녹화내용: 전국시대 스튜디오 녹화",
-          "sourceLabel": "녹화일시"
-        }
-      ],
-      "scheduleType": "production"
-    }
-  },
-  {
     "id": "ps_1796707828809_78276ee8",
     "type": "production-schedule",
     "uploadedAt": "2026-12-08T05:30:28.810Z",
@@ -97,24 +35,6 @@
         {
           "date": "2026-12-21",
           "time": "10:30~16:00"
-        }
-      ]
-    }
-  },
-  {
-    "id": "ps_1796707584507_1a4c1a57",
-    "type": "production-schedule",
-    "uploadedAt": "2026-12-08T05:26:24.508Z",
-    "memo": "기술국 AI성과발표회 · 2026-12-17",
-    "summary": "기술국 AI성과발표회 · 2026-12-17 14:00~17:00",
-    "details": {
-      "title": "기술국 AI성과발표회",
-      "program": "기술국 AI성과발표회",
-      "scheduleType": "production",
-      "entries": [
-        {
-          "date": "2026-12-17",
-          "time": "14:00~17:00"
         }
       ]
     }
@@ -142,28 +62,6 @@
     "external_id": "5f4a4292-be6d-4e8f-b7ac-b06a6566c86e"
   },
   {
-    "id": "ps_1796073543349_471408f9",
-    "type": "production-schedule",
-    "uploadedAt": "2026-11-30T21:19:03.349Z",
-    "memo": "",
-    "summary": "2026년 12월 14일 충북 시사토론 창 프로그램의 2026년 연간뉴스분석 녹화 의뢰 내용입니다.",
-    "details": {
-      "period": "2026-12-14 ~ 2026-12-14",
-      "title": "충북 시사토론 창",
-      "entries": [
-        {
-          "date": "2026-12-14",
-          "time": "12:30-13:40",
-          "place": "4층 뉴스룸 (스튜디오)",
-          "person": "설경철 (담당PD), 패널 4명",
-          "note": "녹화내용: 2026년 연간뉴스분석, 패널 4명 출연 / 좌 2명, 우 2명",
-          "sourceLabel": "녹화일시"
-        }
-      ],
-      "scheduleType": "production"
-    }
-  },
-  {
     "id": "ps_1796073515492_eab0e315",
     "type": "production-schedule",
     "uploadedAt": "2026-11-30T21:18:35.492Z",
@@ -186,28 +84,6 @@
     }
   },
   {
-    "id": "ps_1796073485327_e9ea91db",
-    "type": "production-schedule",
-    "uploadedAt": "2026-11-30T21:18:05.327Z",
-    "memo": "",
-    "summary": "2020년 12월 14일 오전 10시 20분부터 4층 뉴스룸에서 진행되는 '충북 시사토론 창' 녹화 의뢰서입니다.",
-    "details": {
-      "period": "2020-12-14 ~ 2020-12-14",
-      "title": "충북 시사토론 창",
-      "entries": [
-        {
-          "date": "2026-12-14",
-          "time": "10:20-11:30",
-          "place": "4층 뉴스룸",
-          "person": "설경철 (담당PD)",
-          "note": "녹화내용: 12월 월간뉴스분석, 특기사항: 패널 4명 출연 / 좌 2명, 우 2명",
-          "sourceLabel": "녹화일시"
-        }
-      ],
-      "scheduleType": "production"
-    }
-  },
-  {
     "id": "ps_1794174993018_7fb91671",
     "type": "production-schedule",
     "uploadedAt": "2026-11-08T21:56:33.044Z",
@@ -220,24 +96,6 @@
       "entries": [
         {
           "date": "2026-12-27",
-          "time": ""
-        }
-      ]
-    }
-  },
-  {
-    "id": "ps_1794174951999_e0980505",
-    "type": "production-schedule",
-    "uploadedAt": "2026-11-08T21:55:52.037Z",
-    "memo": "김보성/양윤길 · 2026-12-20",
-    "summary": "김보성/양윤길 · 2026-12-20",
-    "details": {
-      "title": "이상훈/안대현",
-      "program": "이상훈/안대현",
-      "scheduleType": "production",
-      "entries": [
-        {
-          "date": "2026-12-20",
           "time": ""
         }
       ]
