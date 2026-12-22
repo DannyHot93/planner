@@ -1,5 +1,24 @@
 [
   {
+    "id": "ps_1797923250295_c64d2eb1",
+    "type": "production-schedule",
+    "uploadedAt": "2026-12-22T07:07:30.296Z",
+    "memo": "Laon 내방 · 2026-12-23",
+    "summary": "Laon 내방 · 2026-12-23 13:00",
+    "details": {
+      "title": "Laon 내방",
+      "program": "Laon 내방",
+      "scheduleType": "production",
+      "entries": [
+        {
+          "date": "2026-12-23",
+          "time": "13:00",
+          "place": "뉴스센터"
+        }
+      ]
+    }
+  },
+  {
     "id": "ps_1797398412815_dd6ca5e1",
     "type": "production-schedule",
     "uploadedAt": "2026-12-16T05:20:12.815Z",
