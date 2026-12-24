@@ -1,5 +1,23 @@
 [
   {
+    "id": "ps_1798074602331_f2ca50db",
+    "type": "production-schedule",
+    "uploadedAt": "2026-12-24T01:10:02.332Z",
+    "memo": "노래교실 휴강 · 2026-12-29",
+    "summary": "노래교실 휴강 · 2026-12-29 14:00",
+    "details": {
+      "title": "노래교실 휴강",
+      "program": "노래교실 휴강",
+      "scheduleType": "production",
+      "entries": [
+        {
+          "date": "2026-12-29",
+          "time": "14:00"
+        }
+      ]
+    }
+  },
+  {
     "id": "ps_1797923250295_c64d2eb1",
     "type": "production-schedule",
     "uploadedAt": "2026-12-22T07:07:30.296Z",
