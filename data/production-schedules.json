@@ -1,5 +1,27 @@
 [
   {
+    "id": "ps_1798082434081_6737dddb",
+    "type": "production-schedule",
+    "uploadedAt": "2026-12-24T03:20:34.082Z",
+    "memo": "",
+    "summary": "전국시대 프로그램 스튜디오 녹화 의뢰서",
+    "details": {
+      "period": null,
+      "title": "전국시대",
+      "entries": [
+        {
+          "date": "2026-12-28",
+          "time": "10:30 ~ 11:30",
+          "place": "공개홀",
+          "person": "장세일",
+          "note": "전국시대 스튜디오 녹화",
+          "sourceLabel": "녹화일시"
+        }
+      ],
+      "scheduleType": "production"
+    }
+  },
+  {
     "id": "ps_1798074602331_f2ca50db",
     "type": "production-schedule",
     "uploadedAt": "2026-12-24T01:10:02.332Z",
