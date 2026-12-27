@@ -40,65 +40,6 @@
     }
   },
   {
-    "id": "ps_1797923250295_c64d2eb1",
-    "type": "production-schedule",
-    "uploadedAt": "2026-12-22T07:07:30.296Z",
-    "memo": "Laon 내방 · 2026-12-23",
-    "summary": "Laon 내방 · 2026-12-23 13:00",
-    "details": {
-      "title": "Laon 내방",
-      "program": "Laon 내방",
-      "scheduleType": "production",
-      "entries": [
-        {
-          "date": "2026-12-23",
-          "time": "13:00",
-          "place": "뉴스센터"
-        }
-      ]
-    }
-  },
-  {
-    "id": "ps_1797398412815_dd6ca5e1",
-    "type": "production-schedule",
-    "uploadedAt": "2026-12-16T05:20:12.815Z",
-    "memo": "",
-    "summary": "12월 23일 수요일, 정오의 희망곡 '심쿵라이브' 가수 최윤영의 녹화 의뢰 일정입니다.",
-    "details": {
-      "period": "2020-12-23 ~ 2020-12-23",
-      "title": "정오의 희망곡",
-      "entries": [
-        {
-          "date": "2026-12-23",
-          "time": "13:00-14:00",
-          "place": "FM DJ 부스 - B",
-          "person": "담당PD: 박서영, 출연: 가수 최윤영",
-          "note": "방송: 2020-12-23 13:00 (60분 간), *심쿵라이브 가수 최윤영, 아티스트 일렉기타 직접 연주 및 라이브, 아티스트 측에서 일렉기타 및 페달보드를 직접 지참할 예정, 문의: 황영은 작가님",
-          "sourceLabel": "녹화일시"
-        }
-      ],
-      "scheduleType": "production"
-    }
-  },
-  {
-    "id": "ps_1796707828809_78276ee8",
-    "type": "production-schedule",
-    "uploadedAt": "2026-12-08T05:30:28.810Z",
-    "memo": "로컬브랜딩딩대학 · 2026-12-21",
-    "summary": "로컬브랜딩딩대학 · 2026-12-21 10:30~16:00",
-    "details": {
-      "title": "로컬브랜딩딩대학",
-      "program": "로컬브랜딩딩대학",
-      "scheduleType": "production",
-      "entries": [
-        {
-          "date": "2026-12-21",
-          "time": "10:30~16:00"
-        }
-      ]
-    }
-  },
-  {
     "id": "ps_1796073515492_eab0e315",
     "type": "production-schedule",
     "uploadedAt": "2026-11-30T21:18:35.492Z",
@@ -118,24 +59,6 @@
         }
       ],
       "scheduleType": "production"
-    }
-  },
-  {
-    "id": "ps_1794174993018_7fb91671",
-    "type": "production-schedule",
-    "uploadedAt": "2026-11-08T21:56:33.044Z",
-    "memo": "이상훈/안대현 · 2026-12-27",
-    "summary": "이상훈/안대현 · 2026-12-27",
-    "details": {
-      "title": "이상훈/양윤길",
-      "program": "이상훈/양윤길",
-      "scheduleType": "production",
-      "entries": [
-        {
-          "date": "2026-12-27",
-          "time": ""
-        }
-      ]
     }
   }
 ]
