@@ -1,5 +1,27 @@
 [
   {
+    "id": "ps_1798448100787_07eba6bb",
+    "type": "production-schedule",
+    "uploadedAt": "2026-12-28T08:55:00.787Z",
+    "memo": "",
+    "summary": "2020년 12월 30일 정오의 희망곡 프로그램의 FM DJ 부스 녹화 일정입니다.",
+    "details": {
+      "period": "2020-12-30 ~ 2020-12-30",
+      "title": "정오의 희망곡",
+      "entries": [
+        {
+          "date": "2026-12-30",
+          "time": "13:00-14:00",
+          "place": "FM DJ 부스 - B",
+          "person": "박서영(담당PD), 담담(가수)",
+          "note": "방송: 2020-12-30 13:00, *심쿵라이브 가수 담담, 어쿠스틱 기타 반주, 마이크, 마이크 스탠드, 기타 연결용 DI 혹은 마이킹 필요, 문의 : 황영은 작가님",
+          "sourceLabel": "녹화일시"
+        }
+      ],
+      "scheduleType": "production"
+    }
+  },
+  {
     "id": "ps_1798082434081_6737dddb",
     "type": "production-schedule",
     "uploadedAt": "2026-12-24T03:20:34.082Z",
