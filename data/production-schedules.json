@@ -1,5 +1,27 @@
 [
   {
+    "id": "ps_1798521460894_de4b2aff",
+    "type": "production-schedule",
+    "uploadedAt": "2026-12-29T05:17:40.895Z",
+    "memo": "",
+    "summary": "프로그램 '충북 시사토론 창'의 신년특집대담 녹화 의뢰 일정입니다.",
+    "details": {
+      "period": "2021-01-13 ~ 2021-01-13",
+      "title": "충북 시사토론 창",
+      "entries": [
+        {
+          "date": "2027-01-13",
+          "time": "14:20-15:30",
+          "place": "4층 뉴스룸",
+          "person": "설경철 PD(담당), 윤건영 교육감(출연)",
+          "note": "신년특집대담 윤건영 교육감에게 듣는다 / 출연 1명 출연 / 대담 / 스튜디오 녹화",
+          "sourceLabel": "녹화일시"
+        }
+      ],
+      "scheduleType": "production"
+    }
+  },
+  {
     "id": "ps_1798511038629_9164582a",
     "type": "production-schedule",
     "uploadedAt": "2026-12-29T02:23:58.630Z",
