@@ -1,5 +1,23 @@
 [
   {
+    "id": "ps_1798539200126_dcf5e0fe",
+    "type": "production-schedule",
+    "uploadedAt": "2026-12-29T10:13:20.127Z",
+    "memo": "시무식 · 2027-01-04",
+    "summary": "시무식 · 2027-01-04",
+    "details": {
+      "title": "시무식",
+      "program": "시무식",
+      "scheduleType": "production",
+      "entries": [
+        {
+          "date": "2027-01-04",
+          "place": "공개홀"
+        }
+      ]
+    }
+  },
+  {
     "id": "ps_1798521483585_fdd82321",
     "type": "production-schedule",
     "uploadedAt": "2026-12-29T05:18:03.585Z",
