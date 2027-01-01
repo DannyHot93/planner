@@ -1,5 +1,22 @@
 [
   {
+    "id": "ps_1798797055363_3ae570e5",
+    "type": "production-schedule",
+    "uploadedAt": "2027-01-01T09:50:55.390Z",
+    "memo": "박현서 사무실 · 2027-01-24",
+    "summary": "박현서 사무실 · 2027-01-24",
+    "details": {
+      "title": "박현서 사무실",
+      "program": "박현서 사무실",
+      "scheduleType": "production",
+      "entries": [
+        {
+          "date": "2027-01-24"
+        }
+      ]
+    }
+  },
+  {
     "id": "ps_1798797035903_4da6f645",
     "type": "production-schedule",
     "uploadedAt": "2027-01-01T09:50:35.930Z",
