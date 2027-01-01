@@ -1,5 +1,22 @@
 [
   {
+    "id": "ps_1798797070579_913f066c",
+    "type": "production-schedule",
+    "uploadedAt": "2027-01-01T09:51:10.606Z",
+    "memo": "김보성 안대현 · 2027-01-31",
+    "summary": "김보성 안대현 · 2027-01-31",
+    "details": {
+      "title": "김보성 안대현",
+      "program": "김보성 안대현",
+      "scheduleType": "production",
+      "entries": [
+        {
+          "date": "2027-01-31"
+        }
+      ]
+    }
+  },
+  {
     "id": "ps_1798797055363_3ae570e5",
     "type": "production-schedule",
     "uploadedAt": "2027-01-01T09:50:55.390Z",
